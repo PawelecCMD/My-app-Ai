@@ -6,6 +6,10 @@ __pycache__/
 .DS_Store
 .gitconfig
 
+# Gemini / GitHub App
+.gemini/
+gha-creds-*.json
+
 # C extensions
 *.so
 
